@@ -1,13 +1,13 @@
 {% set name = "geo-parameters" %}
-{% set version = "0.11.0" %}
+{% set version = "0.12.6" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/geo_parameters-{{ version }}.tar.gz
-  sha256: 1e36a53db06e6d2519a37990dd4b69db7493cadbd1c3fea47fc383a4086dccb6
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/geo_parameters-{{ version }}.tar.gz
+  sha256: f5979666f14d62a55e8549e67265710196f65621de2f81d62baf8f0da1295f29
 
 build:
   noarch: python
@@ -18,10 +18,9 @@ requirements:
   host:
     - python >=3.9
     - pip
-    - setuptools
+    - flit-core >=3.8,<4
   run:
     - python >=3.9
-    - numpy
 
 test:
   imports:
@@ -29,6 +28,7 @@ test:
   commands:
     - pip check
   requires:
+    - python >=3.9
     - pip
 
 about:
