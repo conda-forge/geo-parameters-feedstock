@@ -16,11 +16,11 @@ build:
 
 requirements:
   host:
-    - python {{ python_min }}
+    - python >=3.9
     - pip
     - flit-core >=3.8,<4
   run:
-    - python >={{ python_min }}
+    - python >=3.9
 
 test:
   imports:
@@ -28,7 +28,7 @@ test:
   commands:
     - pip check
   requires:
-    - python {{ python_min }}
+    - python >=3.9
     - pip
 
 about:
