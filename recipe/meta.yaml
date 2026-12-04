@@ -12,18 +12,15 @@ source:
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 5
+  number: 0
 
 requirements:
-  build:
-    - python >=3.9
+  host:
+    - python {{ python_min }}
     - pip
     - flit-core >=3.8,<4
-  host:
-    - python >=3.9
-    - pip
   run:
-    - python >=3.9
+    - python >={{ python_min }}
 
 test:
   imports:
@@ -31,6 +28,7 @@ test:
   commands:
     - pip check
   requires:
+    - python {{ python_min }}
     - pip
 
 about:
