@@ -11,8 +11,8 @@ source:
 
 build:
   noarch: python
-  script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 3
+  script: {{ PYTHON }} -m pip install . -vv --no-deps
+  number: 4
 
 requirements:
   build:
