@@ -12,13 +12,19 @@ source:
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 2
 
 requirements:
+  build:
+    - python >=3.9
+    - pip
+    - setuptools
+    - flit_core >=3.2.0
   host:
     - python >=3.9
     - pip
     - setuptools
+    - flit_core >=3.2.0
   run:
     - python >=3.9
 
