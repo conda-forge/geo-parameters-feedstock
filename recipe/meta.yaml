@@ -1,5 +1,5 @@
 {% set name = "geo-parameters" %}
-{% set version = "0.12.6" %}
+{% set version = "0.13.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/geo_parameters-{{ version }}.tar.gz
-  sha256: f5979666f14d62a55e8549e67265710196f65621de2f81d62baf8f0da1295f29
+  sha256: 60a7c2ca375f88159fb9628ce0db428d45e879cf38f3449c4596cca05b6bc0c3
 
 build:
   noarch: python
